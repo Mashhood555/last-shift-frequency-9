@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cc60e2cdd30b4fb1a795dd22986b62c, type: 3}
+  m_Name: Call4_Nora
+  m_EditorClassIdentifier: Assembly-CSharp::RadioCallData
+  callNumber: 4
+  callerName: NORA VOSS - Harlan Dam night clerk
+  channel: 1
+  mapCell: 
+  transcript: '"Nine, it''s Nora at Harlan Dam. Generator''s coughing, so listen. The river didn''t rise by itself. All four gates were opened by hand at 11:40, on purpose, and I copied the order into my log. There''s a name on it. ...A truck just pulled up. Whoever it is has keys."'
+  transcriptIfSavedA: 
+  transcriptIfSavedB: 
+  ambience: {fileID: 8300000, guid: 90cc6e0c3654b42d6a6d1176c6fd0506, type: 3}
+  rainVolume: 0.55
+  choices:
+  - text: Whose name is on the order, Nora?
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0
+  - text: Bar the door and kill the lamps. Now.
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0
+  - text: Hide that log. I'll get you on the air.
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0

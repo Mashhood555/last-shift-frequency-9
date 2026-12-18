@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cc60e2cdd30b4fb1a795dd22986b62c, type: 3}
+  m_Name: Call2_Truck
+  m_EditorClassIdentifier: Assembly-CSharp::RadioCallData
+  callNumber: 2
+  callerName: DALE - stranded truck driver
+  channel: 1
+  mapCell: A2
+  transcript: '"Anybody? I''m pulled over at grid A2, wipers are shot, and the slope above me is moving. I''ve got maybe one good run left in this rig. Where do I drive?"'
+  transcriptIfSavedA: 
+  transcriptIfSavedB: 
+  ambience: {fileID: 0}
+  rainVolume: 0.5
+  choices:
+  - text: North to Ridge Pass, grid A1.
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0
+  - text: East to Pine Valley Junction, grid B2.
+    isCorrectMapAnswer: 1
+    setsSaveA: 0
+    setsSaveB: 0
+  - text: South-east over the Timber Bridge, grid C3.
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0

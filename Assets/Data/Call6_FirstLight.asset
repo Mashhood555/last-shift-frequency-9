@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cc60e2cdd30b4fb1a795dd22986b62c, type: 3}
+  m_Name: Call6_FirstLight
+  m_EditorClassIdentifier: Assembly-CSharp::RadioCallData
+  callNumber: 6
+  callerName: COUNTY DISPATCH - first light
+  channel: 2
+  mapCell: A3
+  transcript: '"Frequency Nine, this is County. Sun''s coming up. We''re taking the air now. That was your last shift on that tower, operator. Anything for the log?"'
+  transcriptIfSavedA: '"Frequency Nine, this is County. All six of Miller''s trucks checked in. Harlan Dam isn''t answering. Commissioner Pike says the gates failed on their own, and nobody has a log that says otherwise. We take the air from here. Anything for the record?"'
+  transcriptIfSavedB: '"Nine, this is County, on the radio because somebody cut your telephone line at 3:12. We still can''t find Miller''s trucks. Commissioner Pike wants every tape off that tower. Before we come up for them... anything for the record?"'
+  ambience: {fileID: 8300000, guid: e84237de7937140f4a0806ae6e102661, type: 3}
+  rainVolume: 0.08
+  choices:
+  - text: Log every word, with the times. Frequency Nine, signing off.
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0
+  - text: Send someone to check on my callers first.
+    isCorrectMapAnswer: 0
+    setsSaveA: 0
+    setsSaveB: 0
